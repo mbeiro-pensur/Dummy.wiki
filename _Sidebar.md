@@ -1,1 +1,1 @@
-* [Resumen] (https://github.com/mbeiro-pensur/Dummy/wiki/Resumen) 
+* [Resumen](https://github.com/mbeiro-pensur/Dummy/wiki/Resumen) 
