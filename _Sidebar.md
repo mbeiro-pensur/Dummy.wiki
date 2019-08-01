@@ -5,4 +5,5 @@
 * [Antecedentes](https://github.com/mbeiro-pensur/Dummy/wiki/Antecedentes) 
 * [Solución](https://github.com/mbeiro-pensur/Dummy/wiki/Soluci%C3%B3n) 
 * [Etapas](https://github.com/mbeiro-pensur/Dummy/wiki/Etapas) 
-  * [Etapa 0](https://github.com/mbeiro-pensur/Dummy/wiki/Etapa-0) 
+  * [Etapa 0](https://github.com/mbeiro-pensur/Dummy/wiki/Etapa-0)
+    * [Sprint 1](https://github.com/mbeiro-pensur/Dummy/wiki/Sprint-1) 
