@@ -1,4 +1,4 @@
-* [Resumen](https://github.com/mbeiro-pensur/Dummy/wiki/Resumen) 
+* [Resumen](https://github.com/mbeiro-pensur/Dummy/wiki) 
 * [Contexto](https://github.com/mbeiro-pensur/Dummy/wiki/Contexto) 
 * [Requerimientos](https://github.com/mbeiro-pensur/Dummy/wiki/Requerimientos) 
 * [Planificación](https://github.com/mbeiro-pensur/Dummy/wiki/Planificaci%C3%B3n) 
