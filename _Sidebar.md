@@ -2,7 +2,6 @@
 * [Contexto](https://github.com/mbeiro-pensur/Dummy/wiki/Contexto) 
 * [Requerimientos](https://github.com/mbeiro-pensur/Dummy/wiki/Requerimientos) 
 * [Planificación](https://github.com/mbeiro-pensur/Dummy/wiki/Planificaci%C3%B3n) 
-* [Antecedentes](https://github.com/mbeiro-pensur/Dummy/wiki/Antecedentes) 
 * [Solución](https://github.com/mbeiro-pensur/Dummy/wiki/Soluci%C3%B3n) 
 * [Etapas](https://github.com/mbeiro-pensur/Dummy/wiki/Etapas) 
   * [Etapa 0](https://github.com/mbeiro-pensur/Dummy/wiki/Etapa-0)
