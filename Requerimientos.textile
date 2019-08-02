@@ -1,1 +1,1 @@
-Requerimientos verificables y alcance del proyecto
+Aqui se definen los requerimientos del proyecto, todos ellos verificables. Esto incluye: metricas de los algoritmos, dimensiones, nivel de automatizacion, documentación asociada, tiempos, etc. Además, debe quedar claro el alcance, y que cosas quedan fuera de él.
