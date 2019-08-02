@@ -1,1 +1,0 @@
-Explica como se resuleve el problema actualmente
